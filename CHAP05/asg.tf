@@ -90,4 +90,3 @@ resource "aws_cloudwatch_metric_alarm" "cpu_5_low" {
 
   alarm_actions = [aws_autoscaling_policy.scale_in.arn]
 }
-

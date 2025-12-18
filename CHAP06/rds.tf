@@ -53,7 +53,6 @@ resource "aws_rds_cluster_instance" "instance_1" {
   }
 }
 
-/*
 # Aurora MySQL 세컨더리 인스턴스 생성
 resource "aws_rds_cluster_instance" "instance_2" {
   identifier              = "simple-showcase-aurora-mysql-instance-2"
@@ -67,7 +66,6 @@ resource "aws_rds_cluster_instance" "instance_2" {
     Name = "simple-showcase-aurora-mysql-instance-2"
   }
 }
-*/
 
 # Aurora MySQL 보안 그룹 생성
 resource "aws_security_group" "aurora_mysql" {
