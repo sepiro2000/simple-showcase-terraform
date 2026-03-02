@@ -46,6 +46,7 @@ resource "aws_cloudwatch_dashboard" "simple_showcase_dashboard" {
   dashboard_body = jsonencode({
     widgets = [
       {
+        # 첫 번째 위젯: 오토 스케일링 그룹의 CPU 사용률 
         "type" : "metric",
         "x" : 0,
         "y" : 0,
@@ -66,6 +67,7 @@ resource "aws_cloudwatch_dashboard" "simple_showcase_dashboard" {
         }
       },
       {
+        # 두 번째 위젯: 데이터베이스의 CPU 사용률 
         "type" : "metric",
         "x" : 12,
         "y" : 0,
